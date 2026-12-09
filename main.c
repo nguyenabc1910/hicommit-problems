@@ -15,7 +15,7 @@ int main() {
     else if (bmi < 30)
         cout << "OVERWEIGHT";
     else
-        cout << "OBESE"
+        cout << "OBESE";
 
     cout << '\n';
     return 0;
