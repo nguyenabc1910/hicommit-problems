@@ -1,22 +1,21 @@
-#include <iostream>
-using namespace std;
+#include <stdio.h>
 
 int main() {
-    double w, h;
-    cin >> w >> h;
+    double w, h, bmi;
 
-    double BMI = w / ((h / 100.0) * (h / 100.0));
+    scanf("%lf %lf", &w, &h);
 
-    if (BMI < 18.5)
-        cout << "UNDERWEIGHT";
-    else if (BMI < 25)
-        cout << "NORMAL";
-    else if (BMI < 30)
-        cout << "OVERWEIGHT";
-    else
-        cout << "OBESE";
+    bmi = w / ((h / 100.0) * (h / 100.0));
 
-    cout << '\n';
+    if (bmi < 18.5) {
+        printf("UNDERWEIGHT\n");
+    } else if (bmi < 25) {
+        printf("NORMAL\n");
+    } else if (bmi < 30) {
+        printf("OVERWEIGHT\n");
+    } else {
+        printf("OBESE\n");
+    }
 
     return 0;
 }
