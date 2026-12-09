@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 
 int main() {
@@ -11,7 +12,7 @@ int main() {
         k = 400;
     }
     if (k > 300) {
-        tien = 2834LL * (k - 300);
+        tien += 2834LL * (k - 300);
         k = 300;
     }
     if (k > 200) {
@@ -29,7 +30,7 @@ int main() {
 
     tien += 1678LL * k;
 
-    printf("lld\n", tien);
-  
-  return 0;
+    printf("%lld\n", tien);
+
+    return 0;
 }
