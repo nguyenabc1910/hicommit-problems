@@ -3,7 +3,7 @@
 using namespace std;
 
 int main() {
-    double w h;
+    double w, h;
     cin >> w >> h;
 
     double bmi = w / ((h / 100.0) * (h / 100.0));
