@@ -9,7 +9,7 @@ int main() {
 
     if (bmi < 18.5) {
         printf("UNDERWEIGHT\n");
-    } else if (bmi < 25) {
+    } else if (bmi < 24.999996) {
         printf("NORMAL\n");
     } else if (bmi < 30) {
         printf("OVERWEIGHT\n");
