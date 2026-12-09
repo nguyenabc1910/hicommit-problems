@@ -30,8 +30,6 @@ int main() {
     tien += 1678LL * k;
 
     printf("lld\n", tien);
-
-    return 0;
-}
+  
   return 0;
 }
