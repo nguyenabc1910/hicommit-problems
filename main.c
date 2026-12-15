@@ -7,5 +7,5 @@ int main() {
         S = S + i;
     }
     printf("%d", S);
-    return 0
+    return 0;
 }
