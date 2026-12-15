@@ -8,5 +8,5 @@ int main() {
         gt = gt * i;
     }
     printf("%d", gt);
-    retunr 0;
+    return 0;
 }
