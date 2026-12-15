@@ -34,5 +34,5 @@ int main() {
             printf("INVALID");
         }
     }
-    return 0
+    return 0;
 }
