@@ -1,6 +1,5 @@
 
 #include <stdio.h>
-
 int main() {
     double gpa, min;
     int abs;
