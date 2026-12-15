@@ -1,5 +1,6 @@
 
 #include <stdio.h>
+
 int main() {
     double gpa, min;
     int abs;
@@ -20,7 +21,8 @@ int main() {
         printf("PASS\n");
     }
     else {
-        printf("FAIL/n");
+        printf("FAIL\n");
     }
     return 0;
 }
+
