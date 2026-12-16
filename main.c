@@ -3,7 +3,7 @@
 int main() {
     int n, tong = 0;
     scanf("%d", &n);
-    whiel (n > 0) {
+    while (n > 0) {
         tong += n % 10;
         n /= 10;
     }
