@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int n, i, laNguyenTo = 1
+    int n, i, laNguyenTo = 1;
     scanf("%d", &n);
     if (n < 2) {
         laNguyenTo = 0;
